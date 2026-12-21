@@ -1,0 +1,33 @@
+{
+ "n": 3366,
+ "name": "Ratios & Scale Pattern Finder",
+ "function": "spots the pattern in scale ratios from three values and predicts a later term",
+ "palette": "#94a3b8",
+ "layout": "bench",
+ "port": 33660,
+ "defaults": [
+  5.0,
+  6.0,
+  8.0,
+  12.0
+ ],
+ "result": [
+  71.0,
+  1.0,
+  1.0,
+  1.5
+ ],
+ "inputs": [
+  "First value",
+  "Second value",
+  "Third value",
+  "Predict term number"
+ ],
+ "outputs": [
+  "Predicted term",
+  "First jump",
+  "Jump growth",
+  "Average jump"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"14\" y=\"48\" width=\"92\" height=\"26\" rx=\"5\" fill=\"none\" stroke=\"#94a3b8\" stroke-width=\"7\"/><path d=\"M32 48 V64 M52 48 V64 M72 48 V64 M92 48 V64\" stroke=\"#94a3b8\" stroke-width=\"5\"/></svg>"
+}
